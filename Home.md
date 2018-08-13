@@ -1,6 +1,6 @@
 Welcome to the eventbriteclone wiki!
 
-# EventBriteClone Design Docs
+# EventSite Design Docs
 
 * [Live Link](https://event--site.herokuapp.com/#/)
 * [MVP List](mvp-list)
