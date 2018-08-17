@@ -1,4 +1,4 @@
-Welcome to the eventbriteclone wiki!
+Welcome to the EventSite wiki!
 
 [Live Link](https://event--site.herokuapp.com/#/)
 
